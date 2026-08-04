@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/*
+  Araz Marketplace design tokens — ported from Marketplace_Screen_Mockups.html.
+  In Tailwind v4 these @theme vars generate utilities: bg-teal, text-ink,
+  border-line, rounded-bento, etc. Never write raw hex in components.
+*/
+@theme {
+  /* Core four-tone palette */
+  --color-ink: #0B0909;      /* body text, dark bands, primary borders */
+  --color-pine: #2E4540;     /* dashboard sidebars, feature tiles, dark cards */
+  --color-teal: #408175;     /* primary buttons, active nav, success, sales data */
+  --color-peri: #B5B9F0;     /* hero surfaces, highlights, secondary data series */
+  --color-peri-dk: #5C61C9;  /* periwinkle darkened for legible text/links */
+
+  /* Neutrals (tinted toward periwinkle, never pure grey) */
+  --color-paper: #FFFFFF;
+  --color-mist: #F4F5FA;     /* app surface */
+  --color-stone: #E4E6F3;    /* placeholders */
+  --color-stone2: #D2D6EC;   /* darker placeholders */
+  --color-line: #E5E6EE;     /* hairlines */
+  --color-slate: #83868F;    /* secondary text */
+
+  /* Status */
+  --color-ok: #408175;
+  --color-info: #5C61C9;
+  --color-warn: #8A6A22;
+  --color-bad: #9E4343;
+
+  /* Radii */
+  --radius-bento: 16px;
+
+  /* Fonts */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--color-mist);
+    color: var(--color-ink);
+  }
+}
